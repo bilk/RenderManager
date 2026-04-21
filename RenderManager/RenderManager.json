@@ -1,0 +1,15 @@
+{
+  "Author": "Treezy",
+  "Name": "Render Manager",
+  "Punchline": "Manages different types of rendering",
+  "Description": "Manages different types of rendering",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "render",
+    "manager",
+    "graphics",
+    "gpu",
+    "fps",
+    "optimize"
+  ]
+}
