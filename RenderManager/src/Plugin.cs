@@ -12,6 +12,8 @@ public sealed class Plugin : IDalamudPlugin
     [PluginService] internal static IDalamudPluginInterface PluginInterface { get; private set; } = null!;
     [PluginService] internal static ICommandManager CommandManager { get; private set; } = null!;
     [PluginService] internal static IGameInteropProvider GameInteropProvider { get; private set; } = null!;
+    [PluginService] internal static IPluginLog PLog { get; private set; } = null!;
+    
 
     public readonly WindowSystem WindowSystem = new("RenderManager");
     private MainWindow mainWindow;
